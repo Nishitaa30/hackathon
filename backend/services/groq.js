@@ -1,10 +1,10 @@
 // the AI brain (groq)
 import Groq from "groq-sdk";
 
-const MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
+export const MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
 
 let client = null;
-function getClient() {
+export function getClient() {
   if (!client) {
     client = new Groq({ apiKey: process.env.GROQ_API_KEY });
   }

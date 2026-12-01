@@ -1,7 +1,7 @@
 // manager dashboard
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { getStats, getHistory } from "../api.js";
+import { getStats, getHistory, getGaps } from "../api.js";
 import TicketIcon, { ChatIcon, CheckIcon, TrendIcon } from "./TicketIcon.jsx";
 
 function IntentBadge({ intent }) {
@@ -35,6 +35,92 @@ function StatusBadge({ status }) {
     >
       {status}
     </span>
+  );
+}
+
+const PRIORITY_STYLE = {
+  Highest: { color: "#b91c1c", bg: "#fef2f2" },
+  High: { color: "#c2410c", bg: "#fff7ed" },
+  Medium: { color: "#a16207", bg: "#fefce8" },
+  Low: { color: "#4b5563", bg: "#f3f4f6" },
+};
+
+function TriageBadges({ triage }) {
+  if (!triage) return null;
+  const p = PRIORITY_STYLE[triage.priority] || PRIORITY_STYLE.Medium;
+  return (
+    <>
+      <span
+        title={triage.reason || ""}
+        className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold"
+        style={{ color: p.color, background: p.bg }}
+      >
+        {triage.priority}
+      </span>
+      <span className="hidden shrink-0 rounded-full bg-august-blush/60 px-2 py-0.5 text-[10px] font-semibold capitalize text-august-ink/70 sm:inline">
+        {triage.category.replace("-", " ")}
+      </span>
+    </>
+  );
+}
+
+const ACTION_STYLE = {
+  "write-article": { label: "Write new article", color: "#bf2051", bg: "#fdf2f4" },
+  "update-article": { label: "Improve article", color: "#1d4ed8", bg: "#eff6ff" },
+  "add-not-offered-note": { label: "Say we don't offer this", color: "#4b5563", bg: "#f3f4f6" },
+};
+
+function GapCard({ gap }) {
+  const [open, setOpen] = useState(false);
+  const a = ACTION_STYLE[gap.action] || ACTION_STYLE["write-article"];
+  return (
+    <div className="rounded-xl border border-gray-100 bg-white/70 px-3 py-2">
+      <button onClick={() => setOpen(!open)} className="flex w-full items-center gap-3 text-left">
+        <span className="w-10 shrink-0 text-center font-display text-lg font-bold text-august-crimson tabular-nums">
+          {gap.asked}
+        </span>
+        <span className="min-w-0 flex-1 truncate text-sm font-medium text-august-ink/80">{gap.title}</span>
+        <span
+          className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold"
+          style={{ color: a.color, background: a.bg }}
+        >
+          {a.label}
+        </span>
+        <span className="shrink-0 text-xs text-august-ink/40">{open ? "▲" : "▼"}</span>
+      </button>
+      {open && (
+        <div className="mt-2 space-y-2 border-t border-gray-100 pl-[52px] pt-2 text-xs text-august-ink/70">
+          {gap.articleTitle && (
+            <div>
+              <span className="font-semibold">Suggested article: </span>
+              {gap.articleTitle}
+            </div>
+          )}
+          {gap.relatedArticle && (
+            <div>
+              <span className="font-semibold">Closest article today: </span>
+              <a href={gap.relatedArticle.link} target="_blank" rel="noreferrer" className="text-august-crimson underline">
+                {gap.relatedArticle.title}
+              </a>
+            </div>
+          )}
+          {gap.outline?.length > 0 && (
+            <ul className="list-disc space-y-0.5 pl-4">
+              {gap.outline.map((o) => <li key={o}>{o}</li>)}
+            </ul>
+          )}
+          <div>
+            <div className="font-semibold">What customers asked:</div>
+            <ul className="mt-0.5 space-y-0.5">
+              {gap.questions.map((q) => (
+                <li key={q.text}>“{q.text}”{q.count > 1 && <span className="text-august-ink/40"> ×{q.count}</span>}</li>
+              ))}
+              {gap.moreQuestions > 0 && <li className="text-august-ink/40">+ {gap.moreQuestions} more</li>}
+            </ul>
+          </div>
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -81,6 +167,9 @@ export default function Dashboard() {
   const [stats, setStats] = useState(null);
   const [history, setHistory] = useState([]);
   const [rangeKey, setRangeKey] = useState("all"); 
+  const [gaps, setGaps] = useState(null);
+  const [gapsLoading, setGapsLoading] = useState(false);
+  const [showAllGaps, setShowAllGaps] = useState(false);
 
   
   function rangeFor(key) {
@@ -109,6 +198,23 @@ export default function Dashboard() {
     const t = setInterval(() => refresh(), 4000); 
     return () => clearInterval(t);
     
+  }, [rangeKey]);
+
+  // gaps use AI, so load them only when the date range changes (not every 4s)
+  async function loadGaps(fresh = false) {
+    setGapsLoading(true);
+    try {
+      setGaps(await getGaps(rangeFor(rangeKey), fresh));
+    } catch {
+      setGaps({ gaps: [], error: true });
+    } finally {
+      setGapsLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    loadGaps();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rangeKey]);
 
   const PRESETS = [
@@ -214,6 +320,18 @@ export default function Dashboard() {
               {shownTickets.length} total
             </span>
           </div>
+          {stats.byCategory && Object.keys(stats.byCategory).length > 0 && (
+            <div className="mb-3 flex flex-wrap gap-2 text-[11px] text-august-ink/60">
+              <span className="font-semibold text-august-ink/70">Smart triage:</span>
+              {Object.entries(stats.byCategory)
+                .sort((a, b) => b[1] - a[1])
+                .map(([cat, n]) => (
+                  <span key={cat} className="rounded-full border border-gray-200 bg-white px-2 py-0.5 capitalize">
+                    {cat.replace("-", " ")} · {n}
+                  </span>
+                ))}
+            </div>
+          )}
           <div className="nice-scroll max-h-64 space-y-2 overflow-y-auto pr-1">
             {shownTickets.length === 0 && (
               <div className="py-4 text-center text-sm text-august-ink/40">
@@ -237,6 +355,7 @@ export default function Dashboard() {
                   <span className="min-w-0 flex-1 truncate text-xs text-august-ink/70">
                     {t.question}
                   </span>
+                  <TriageBadges triage={t.triage} />
                   {t.status && <StatusBadge status={t.status} />}
                   {href && (
                     <span className="shrink-0 text-august-crimson opacity-0 transition group-hover:opacity-100">
@@ -249,6 +368,48 @@ export default function Dashboard() {
           </div>
         </motion.div>
       )}
+
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.24 }}
+        className="glass mb-8 rounded-3xl p-6"
+      >
+        <div className="mb-1 flex flex-wrap items-center justify-between gap-2">
+          <h3 className="font-display text-base font-bold text-august-ink">Knowledge gaps</h3>
+          <button
+            onClick={() => loadGaps(true)}
+            disabled={gapsLoading}
+            className="rounded-full border border-gray-200 bg-white px-3 py-1 text-xs font-semibold text-august-ink/60 transition hover:border-august-crimson hover:text-august-crimson disabled:opacity-50"
+          >
+            {gapsLoading ? "Checking…" : "Refresh"}
+          </button>
+        </div>
+        <p className="mb-4 text-xs text-august-ink/50">
+          Questions the bot could not answer, grouped by need. Fix the top ones first to cut tickets.
+          {gaps?.unansweredQuestions > 0 &&
+            ` ${gaps.unansweredQuestions} unanswered questions → ${gaps.gaps.length} gaps` +
+              (gaps.source === "ai" ? " (grouped by AI)." : " (grouped by keywords).")}
+        </p>
+        {!gaps && <div className="text-sm text-august-ink/40">Loading…</div>}
+        {gaps?.error && <div className="text-sm text-august-ink/40">Could not load knowledge gaps.</div>}
+        {gaps && !gaps.error && gaps.gaps.length === 0 && (
+          <div className="text-sm text-august-ink/40">No gaps in this period — the bot answered everything.</div>
+        )}
+        <div className="space-y-2">
+          {gaps?.gaps?.slice(0, showAllGaps ? undefined : 6).map((g) => (
+            <GapCard key={g.title + g.asked} gap={g} />
+          ))}
+        </div>
+        {gaps?.gaps?.length > 6 && (
+          <button
+            onClick={() => setShowAllGaps(!showAllGaps)}
+            className="mt-3 text-xs font-semibold text-august-crimson hover:underline"
+          >
+            {showAllGaps ? "Show fewer" : `Show all ${gaps.gaps.length}`}
+          </button>
+        )}
+      </motion.div>
 
       <motion.div
         initial={{ opacity: 0, y: 16 }}

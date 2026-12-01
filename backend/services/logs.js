@@ -22,7 +22,7 @@ async function persist() {
   await writeFile(LOGS_PATH, JSON.stringify(logs, null, 2), "utf-8");
 }
 
-export async function logTurn({ question, answer, intent, heroTopic, topic, ticketKey }) {
+export async function logTurn({ question, answer, intent, heroTopic, topic, ticketKey, triage }) {
   logs.push({
     at: new Date().toISOString(),
     question,
@@ -31,6 +31,9 @@ export async function logTurn({ question, answer, intent, heroTopic, topic, tick
     heroTopic: heroTopic || null,
     topic: topic || heroTopic || null, 
     ticketKey: ticketKey || null,
+    triage: triage
+      ? { category: triage.category, product: triage.product, priority: triage.priority, sentiment: triage.sentiment, team: triage.team, reason: triage.reason }
+      : null,
   });
   await persist();
 }
@@ -85,8 +88,17 @@ export function getStats({ from, to } = {}) {
         question: l.question,
         at: l.at,
         status: l.ticketStatus || "To Do",
+        triage: l.triage || null,
       });
     }
+  }
+
+  const byCategory = {};
+  const byPriority = {};
+  for (const t of tickets) {
+    if (!t.triage) continue;
+    byCategory[t.triage.category] = (byCategory[t.triage.category] || 0) + 1;
+    byPriority[t.triage.priority] = (byPriority[t.triage.priority] || 0) + 1;
   }
 
   return {
@@ -96,8 +108,29 @@ export function getStats({ from, to } = {}) {
     deflectionRate,
     byTopic,
     tickets,
+    byCategory,
+    byPriority,
     recent: rows.slice(-10).reverse(),
     
     jiraBaseUrl: process.env.JIRA_BASE_URL || null,
   };
+}
+
+// past tickets that look like this one - for the agent helper
+export function findSimilarTickets({ words, category, excludeKey, limit = 3 }) {
+  const wanted = new Set(words);
+  const seen = new Set();
+  const scored = [];
+  for (let i = logs.length - 1; i >= 0; i--) {
+    const l = logs[i];
+    if (!l.ticketKey || l.ticketKey === excludeKey || seen.has(l.ticketKey)) continue;
+    seen.add(l.ticketKey);
+    const text = (l.question || "").toLowerCase();
+    let score = 0;
+    for (const w of wanted) if (text.includes(w)) score += 1;
+    if (score === 0) continue;
+    if (category && l.triage?.category === category) score += 1;
+    scored.push({ key: l.ticketKey, question: l.question, status: l.ticketStatus || "To Do", score });
+  }
+  return scored.sort((a, b) => b.score - a.score).slice(0, limit);
 }

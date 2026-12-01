@@ -33,3 +33,10 @@ export async function getHistory(range) {
   const res = await fetch(`/api/history${rangeQuery(range)}`);
   return res.json();
 }
+
+export async function getGaps(range, fresh = false) {
+  const q = rangeQuery(range);
+  const extra = fresh ? (q ? "&fresh=1" : "?fresh=1") : "";
+  const res = await fetch(`/api/gaps${q}${extra}`);
+  return res.json();
+}

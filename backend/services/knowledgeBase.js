@@ -22,7 +22,7 @@ const STOP_WORDS = new Set([
 
 const KEEP_SHORT = new Set(["ap", "ar", "po", "gl"]);
 
-function tokenize(text) {
+export function tokenize(text) {
   return text
     .toLowerCase()
     .replace(/[^a-z0-9\s]/g, " ")
@@ -84,4 +84,34 @@ export function detectHeroTopic(question) {
     if (re.test(question)) return topic;
   }
   return null;
+}
+
+// stricter than searchArticles: whole words only, and at least half of the
+// question's specific words must be in the article's title or tags.
+// used by the gap finder and the agent helper, where a wrong article looks bad.
+const GENERIC = new Set([
+  "not", "working", "work", "unable", "able", "cannot", "cant", "issue", "problem", "error",
+  "customer", "user", "need", "help", "please", "getting", "get", "does", "page",
+]);
+const PRODUCT_WORDS = new Set(["procesync", "mono", "dev", "augustinnovate", "august"]);
+
+export function keyWords(text) {
+  const all = tokenize(text);
+  const specific = all.filter((w) => !GENERIC.has(w));
+  return new Set(specific.length ? specific : all);
+}
+
+export function findRelevantArticles(text, limit = 3) {
+  const words = [...keyWords(text)].filter((w) => !PRODUCT_WORDS.has(w));
+  if (words.length === 0) return [];
+  return searchArticles(text, 8)
+    .map(({ article }) => {
+      const own = new Set(tokenize([article.title, ...(article.tags || [])].join(" ")));
+      const hits = words.filter((w) => own.has(w)).length;
+      return { article, hits, ratio: hits / words.length };
+    })
+    .filter((m) => m.hits > 0 && m.ratio >= 0.5)
+    .sort((a, b) => b.ratio - a.ratio)
+    .slice(0, limit)
+    .map((m) => m.article);
 }
