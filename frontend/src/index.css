@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #fafaf9; /* warm sand base */
+  color: #1c1917;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  /* Tighter, more premium display headings. */
+  .font-display {
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  /* Glassy card — frosted look over the animated background. */
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset,
+      0 20px 40px -24px rgba(28, 25, 23, 0.25);
+  }
+
+  /* A small section label chip. */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 9999px;
+    border: 1px solid #e7e5e4;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0.3rem 0.85rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #bf2051;
+  }
+
+  /* Animated crimson gradient text for big headings. */
+  .brand-gradient-text {
+    background: linear-gradient(110deg, #771333, #bf2051, #e05a7a, #bf2051);
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 6s ease infinite;
+  }
+
+  /* Glowing primary button. */
+  .btn-glow {
+    position: relative;
+    background: linear-gradient(120deg, #bf2051, #e05a7a);
+    box-shadow: 0 10px 30px -8px rgba(191, 32, 81, 0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn-glow:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 40px -8px rgba(191, 32, 81, 0.75);
+  }
+}
+
+/* Soft custom scrollbar inside the chat. */
+.nice-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.nice-scroll::-webkit-scrollbar-thumb {
+  background: #f9c9d4;
+  border-radius: 8px;
+}

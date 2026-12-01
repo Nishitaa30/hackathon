@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="psTile" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c02050"/>
+      <stop offset="1" stop-color="#89123b"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#psTile)"/>
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M45.86 40 A16 16 0 0 1 16.24 34.78"/>
+    <path d="M18.14 24 A16 16 0 0 1 47.76 29.22"/>
+  </g>
+  <circle cx="32" cy="32" r="5" fill="#ffffff"/>
+</svg>

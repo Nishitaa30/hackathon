@@ -1,0 +1,722 @@
+[
+  {
+    "id": "KB-001",
+    "topic": "augustinnovate",
+    "title": "What is Augustinnovate",
+    "tags": ["company", "about", "augustinnovate", "services"],
+    "body": "Augustinnovate is a technology partner based in Bengaluru, India. We help businesses work faster by automating their processes and setting up the right software. Our main areas are monday.com work management, Salesforce CRM, Freshworks support tools, and custom software. We have transformed 50+ businesses and focus on clear results like less manual work and faster resolution.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-002",
+    "topic": "augustinnovate",
+    "title": "What services does Augustinnovate offer",
+    "tags": ["services", "monday", "salesforce", "freshworks", "custom software"],
+    "body": "Augustinnovate offers five main services: monday.com setup for work management, Salesforce CRM implementation, Freshworks for IT and customer support, custom software like web and mobile apps, and engineering services such as cloud and DevOps. We handle the full journey from understanding your needs to launch and support.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-003",
+    "topic": "augustinnovate",
+    "title": "Where is Augustinnovate located",
+    "tags": ["location", "office", "bengaluru", "contact"],
+    "body": "Augustinnovate is based in Bengaluru, India. You can reach the team through the contact form on our website to book a free consultation.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-004",
+    "topic": "augustinnovate",
+    "title": "How does Augustinnovate work with clients",
+    "tags": ["methodology", "process", "steps", "implementation"],
+    "body": "We follow a simple five-step method: understand your needs and map your process, plan the solution, build and set it up, test and train your team, and finally go live with ongoing support. This keeps the project clear and low-risk from start to finish.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-005",
+    "topic": "procesync",
+    "title": "What is Procesync",
+    "tags": ["procesync", "product", "extraction", "validation", "integration", "documents"],
+    "body": "Procesync is our AI document-processing platform. It does three main things: it extracts data from business documents like invoices and purchase orders with high accuracy, it validates that data against your rules (such as GST, HSN and amount checks), and it integrates the results into your other systems like your ERP, Tally, or Salesforce. In short, Procesync turns documents into clean, checked data and sends it where it needs to go.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-006",
+    "topic": "procesync",
+    "title": "What are the main parts of Procesync",
+    "tags": ["procesync", "modules", "extraction", "validation", "integration"],
+    "body": "Procesync works in three steps. First, extraction: AI reads PDFs, images, and Excel files and pulls out the key fields. Second, validation: it checks the data against your business rules and flags anything wrong for review. Third, integration: it sends the clean data out to your ERP, accounting system, or other tools through connectors, webhooks, or an API. It also has dashboards and reports on top.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-007",
+    "topic": "procesync",
+    "title": "How does Procesync read documents",
+    "tags": ["procesync", "extraction", "ai", "pdf", "excel", "email"],
+    "body": "Procesync uses AI to pull data from PDFs, images, and Excel files with high accuracy. It can take documents straight from email, spot duplicate documents automatically, and fall back to another method if one reading fails. This means your team does not have to type invoice data by hand.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-008",
+    "topic": "procesync",
+    "title": "What systems does Procesync connect to",
+    "tags": ["procesync", "integration", "tally", "erpnext", "connectors", "erp"],
+    "body": "Procesync connects to accounting and ERP systems like Tally and ERPNext for posting entries, and to tools like Google Drive and WhatsApp for bringing documents in. It also supports a catalogue of sign-in (OAuth) providers, so it fits into the tools your business already uses.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-009",
+    "topic": "procesync",
+    "title": "Can Procesync post to Tally or ERPNext",
+    "tags": ["procesync", "tally", "erpnext", "posting", "erp", "accounting"],
+    "body": "Yes. Procesync can post finance entries directly into accounting systems such as Tally and ERPNext. Once a document is validated and approved, the data flows into your ERP without manual re-entry.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-010",
+    "topic": "procesync",
+    "title": "Can Procesync bring in documents from WhatsApp or email",
+    "tags": ["procesync", "whatsapp", "email", "ingestion", "documents"],
+    "body": "Yes. Procesync can take documents in from email and from WhatsApp, as well as from Google Drive or direct upload. This makes it easy for suppliers and staff to send invoices the way they already do.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-011",
+    "topic": "procesync",
+    "title": "Does Procesync detect duplicate documents",
+    "tags": ["procesync", "duplicate", "detection", "invoice"],
+    "body": "Yes. Procesync automatically spots duplicate documents, so the same invoice is not processed or paid twice. This is part of its document reading and checking step.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-012",
+    "topic": "procesync",
+    "title": "Does Procesync support digital signatures",
+    "tags": ["procesync", "digital signature", "signing", "documents"],
+    "body": "Yes. Procesync supports digital signatures as part of its document lifecycle. It can also create PDFs, use custom document types, track status changes, and keep an audit log of changes.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-013",
+    "topic": "procesync",
+    "title": "What is the Document Assistant in Procesync",
+    "tags": ["procesync", "document assistant", "ai", "q&a", "workbench"],
+    "body": "The Document Assistant is a built-in AI helper that lets you ask questions about your documents in plain language. It works alongside the Workbench, a single queue where your team handles exceptions and actions that need a human.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-014",
+    "topic": "procesync",
+    "title": "Is Procesync secure and multi-tenant",
+    "tags": ["procesync", "security", "multi-tenant", "rbac", "workspace"],
+    "body": "Yes. Procesync keeps each business in its own isolated workspace, with role-based access so people only see what they are allowed to. It also supports per-workspace settings and your own branding. This keeps your data separate and secure.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-015",
+    "topic": "procesync",
+    "title": "Does Procesync support multiple currencies",
+    "tags": ["procesync", "currency", "multi-currency", "treasury"],
+    "body": "Yes. Procesync supports multiple currencies, which is handled as part of its Treasury and cash reconciliation module. This helps businesses that deal with suppliers or customers in different currencies.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-016",
+    "topic": "procesync",
+    "title": "What reports does Procesync offer",
+    "tags": ["procesync", "reporting", "analytics", "aging", "dashboard", "excel"],
+    "body": "Procesync has a report builder you can configure, with ready reports like AP and AR aging, dashboards, and Excel export. This gives finance managers a clear view of what is pending and where money is tied up.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-017",
+    "topic": "procesync",
+    "title": "What are customer and vendor portals",
+    "tags": ["procesync", "portal", "customer", "vendor", "self-service"],
+    "body": "Procesync offers self-service portals where your customers and vendors can log in to see their invoices and purchase orders, and update their own master data. This cuts down on back-and-forth emails and phone calls.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-018",
+    "topic": "procesync",
+    "title": "What is master data in Procesync",
+    "tags": ["procesync", "master data", "vendor", "customer", "onboarding"],
+    "body": "Master data is your core records: vendors, customers, items, and rate contracts. Procesync helps you onboard and manage these in one place, so invoices and orders always link to the right party and price.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-019",
+    "topic": "procesync",
+    "title": "How accurate and fast is Procesync",
+    "tags": ["procesync", "accuracy", "speed", "extraction"],
+    "body": "Procesync reads documents with high accuracy and adds smart checks to catch errors. Anything it is unsure about is flagged for a person to review in the Workbench, so nothing wrong slips through.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-020",
+    "topic": "procesync",
+    "title": "How do I get started with Procesync",
+    "tags": ["procesync", "setup", "getting started", "demo", "onboarding"],
+    "body": "To get started, request a demo on the Procesync website. The team helps you connect your document sources and ERP, set up your rules and approvals, and run your first documents. Setup is quick because it fits into tools you already use.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-021",
+    "topic": "procesync",
+    "title": "How much does Procesync cost",
+    "tags": ["procesync", "pricing", "cost", "plans", "price"],
+    "body": "Procesync pricing depends on your volume and the modules you need. For an exact quote for your business, please request pricing on the Procesync website and the team will share a plan that fits you.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-022",
+    "topic": "ap",
+    "title": "What is AP (Accounts Payable)",
+    "tags": ["ap", "accounts payable", "invoice", "payment", "finance"],
+    "body": "Accounts Payable (AP) is the money a business owes to its suppliers. The usual flow is: an invoice arrives, its details are captured, it is matched against the purchase order and goods received, it is approved by the right person, and then it is paid. Procesync automates this whole flow so finance teams spend less time on manual work.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-023",
+    "topic": "ap",
+    "title": "What does Procesync Accounts Payable handle",
+    "tags": ["ap", "accounts payable", "vendor invoice", "po", "goods receipt", "credit note"],
+    "body": "Procesync's Accounts Payable module handles vendor invoices, purchase orders (PO), goods receipt matching, and credit and debit notes. It checks invoices against these records before they are approved and paid, so you only pay for what you ordered and received.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-024",
+    "topic": "ap",
+    "title": "What is 2-way, 3-way and 4-way matching",
+    "tags": ["ap", "matching", "two-way", "three-way", "four-way", "validation"],
+    "body": "Matching checks an invoice against other documents before you pay. Two-way matching checks the invoice against the purchase order. Three-way adds the goods-received note. Four-way adds a further check such as inspection or quality. Procesync supports 2-way, 3-way, and 4-way validation.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-025",
+    "topic": "ap",
+    "title": "What is a purchase order (PO)",
+    "tags": ["ap", "purchase order", "po", "procurement"],
+    "body": "A purchase order (PO) is a document a buyer sends to a supplier listing what they want to buy, how many, and the agreed price. During AP, the invoice is checked against the PO to make sure you are billed for the right items at the right price.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-026",
+    "topic": "ap",
+    "title": "Does Procesync handle credit and debit notes",
+    "tags": ["ap", "credit note", "debit note", "adjustment"],
+    "body": "Yes. Procesync's Accounts Payable module handles credit and debit notes along with invoices. This lets you record adjustments, returns, and corrections against a supplier correctly.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-027",
+    "topic": "ar",
+    "title": "What is AR (Accounts Receivable)",
+    "tags": ["ar", "accounts receivable", "invoice", "collection", "finance"],
+    "body": "Accounts Receivable (AR) is the money customers owe to a business. The usual flow is: raise an invoice, send it to the customer, track whether it is paid, follow up to collect payment, and reconcile it in the books. Procesync automates this so cash comes in on time.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-028",
+    "topic": "ar",
+    "title": "What does Procesync Accounts Receivable handle",
+    "tags": ["ar", "accounts receivable", "sales invoice", "pod", "collections", "deductions"],
+    "body": "Procesync's Accounts Receivable module handles sales invoices, links to the customer's purchase order, delivery notes, and Proof of Delivery (POD). It also manages collections and handles deductions and returns, so your receivables stay accurate and up to date.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-029",
+    "topic": "ar",
+    "title": "What is Proof of Delivery (POD) in Procesync",
+    "tags": ["ar", "pod", "proof of delivery", "delivery note"],
+    "body": "Proof of Delivery (POD) is the record that goods were delivered to and received by the customer. Procesync's Accounts Receivable module tracks POD along with delivery notes, so you can confirm delivery before chasing or settling a payment.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-030",
+    "topic": "ar",
+    "title": "Does Procesync handle collections and deductions",
+    "tags": ["ar", "collections", "deductions", "returns", "receivable"],
+    "body": "Yes. Procesync's Accounts Receivable module supports collections (following up on unpaid invoices) and handles deductions and returns. This helps your team recover money owed and record any adjustments correctly.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-031",
+    "topic": "ar",
+    "title": "What is the difference between AP and AR",
+    "tags": ["ar", "ap", "difference", "compare", "finance"],
+    "body": "AP (Accounts Payable) is money your business owes to suppliers. AR (Accounts Receivable) is money customers owe to you. In short: AP is money going out, AR is money coming in. Procesync covers both.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-032",
+    "topic": "procesync",
+    "title": "What is Treasury and Cash Reconciliation",
+    "tags": ["procesync", "treasury", "cash", "reconciliation", "bank", "ach"],
+    "body": "Procesync's Treasury module matches your bank statements to remittances, handles ACH payment processing, manages cash cases, and supports multiple currencies. This makes sure the money in your bank matches your records.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-033",
+    "topic": "procesync",
+    "title": "What is bank reconciliation in Procesync",
+    "tags": ["procesync", "bank reconciliation", "remittance", "treasury", "matching"],
+    "body": "Bank reconciliation means matching what is in your bank account against your payment records (remittances). Procesync does this matching automatically as part of its Treasury module, so you can quickly spot anything that does not line up.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-034",
+    "topic": "mono-dev",
+    "title": "What is mono-dev",
+    "tags": ["mono-dev", "monodev", "product", "accounts payable", "workflow", "finance"],
+    "body": "mono-dev is our finance automation product for teams that want to design and own their own finance workflows. It covers the full finance back office: Accounts Payable, Accounts Receivable, and Treasury. It handles invoice capture, GL coding, PO and three-way matching, approval routing with your own rules, a full audit trail, and posting into your accounting system. It uses Procesync's document AI underneath, and adds the workflow, approvals, and control on top.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-035",
+    "topic": "mono-dev",
+    "title": "How is mono-dev different from Procesync",
+    "tags": ["mono-dev", "procesync", "difference", "compare"],
+    "body": "Think of it as two layers. Procesync is the document engine: it extracts data from invoices and documents, validates it against your rules, and integrates it into your systems. mono-dev sits on top as the finance workflow product: it uses that clean data to run Accounts Payable, Accounts Receivable, approvals, and the full process, which your team designs and owns. So Procesync turns documents into checked data; mono-dev runs the finance process around it.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-036",
+    "topic": "procesync",
+    "title": "What are approval chains in Procesync",
+    "tags": ["procesync", "approval", "chains", "maker-checker", "quorum", "routing"],
+    "body": "Approval chains let you set multi-step, ordered approvals. You can choose modes like single approver, any one of a group, all of a group, a quorum (a set number), and amount-based routing where bigger amounts go to higher approvers. It also supports maker-checker, where one person prepares and another approves.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-037",
+    "topic": "procesync",
+    "title": "What are process flows in Procesync",
+    "tags": ["procesync", "process flows", "workflow", "canvas", "stages"],
+    "body": "Process flows are a visual canvas where you design your AP and AR stages: extraction, then validation, then approval, then posting. You can lay out how a document moves through your business, step by step, without writing code.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-038",
+    "topic": "procesync",
+    "title": "What is the validation and rule engine in Procesync",
+    "tags": ["procesync", "validation", "rules", "tolerance", "policy", "engine"],
+    "body": "The rule engine lets you set configurable rules and tolerance thresholds (how much difference is allowed before something is flagged). It supports policy versioning and lets you revalidate or replay documents if a rule changes. This keeps checks consistent and up to date.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-039",
+    "topic": "procesync",
+    "title": "Can I build custom business logic in Procesync",
+    "tags": ["procesync", "code workflows", "custom", "automation", "event-driven"],
+    "body": "Yes. Procesync has code workflows that let you add custom, event-driven business logic in a safe, restricted way. This means you can handle special rules unique to your business without changing the core system.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-040",
+    "topic": "procesync",
+    "title": "What is the Workbench in Procesync",
+    "tags": ["procesync", "workbench", "exceptions", "queue", "operations"],
+    "body": "The Workbench is a single queue where your team handles exceptions and actions that need a human, such as documents the system flagged for review. It keeps all the work that needs attention in one clear place.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-041",
+    "topic": "augustinnovate",
+    "title": "How do I contact support",
+    "tags": ["support", "contact", "help", "ticket"],
+    "body": "If you have a question the chatbot cannot answer, it can raise a support ticket for you. You will get a ticket number and can check its status anytime in this chat. For other queries, you can also use the contact form on the Augustinnovate website.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-042",
+    "topic": "augustinnovate",
+    "title": "How do I check my ticket status",
+    "tags": ["ticket", "status", "track", "support"],
+    "body": "To check a ticket, just type your ticket number (for example SUP-1234) in this chat and ask for its status. The bot will look it up and tell you where it stands. You can do this anytime.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-043",
+    "topic": "augustinnovate",
+    "title": "Can I book a demo or consultation",
+    "tags": ["demo", "consultation", "sales", "contact"],
+    "body": "Yes. You can book a free consultation through the Augustinnovate website, or request a product demo for Procesync or mono-dev. The team will walk you through how it fits your business.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-044",
+    "topic": "procesync",
+    "title": "How do I upload documents to Procesync",
+    "tags": ["procesync", "upload", "documents", "drag and drop", "api", "invoice"],
+    "body": "You can drag and drop invoices, purchase orders, and bills as PDFs or images straight into Procesync, or send them in through an API. There is no need to type anything in by hand.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-045",
+    "topic": "procesync",
+    "title": "Can Procesync pull documents from Google Drive or OneDrive",
+    "tags": ["procesync", "google drive", "onedrive", "storage", "auto-pull", "ingestion"],
+    "body": "Yes. Connect your Google Drive or OneDrive once, and Procesync automatically picks up new files on a schedule. You do not have to upload them manually each time.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-046",
+    "topic": "procesync",
+    "title": "Does Procesync process documents from email automatically",
+    "tags": ["procesync", "email", "email-in", "automatic", "ingestion"],
+    "body": "Yes. Documents that arrive over email are processed automatically, without anyone needing to touch them. This is handy when suppliers send invoices by email.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-047",
+    "topic": "procesync",
+    "title": "What are extraction templates in Procesync",
+    "tags": ["procesync", "extraction templates", "fields", "invoice number", "line items"],
+    "body": "Extraction templates let you set up which fields to pull from each type of document, such as invoice number, dates, line items, totals, and tax. This teaches the system exactly what to read for your documents.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-048",
+    "topic": "procesync",
+    "title": "What is field mapping in Procesync",
+    "tags": ["procesync", "field mapping", "drag and drop", "setup"],
+    "body": "Field mapping is a simple drag-and-drop way to tell Procesync where each extracted value should go. For example, you can map the amount it reads to the amount field in your system.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-049",
+    "topic": "procesync",
+    "title": "Can Procesync read tables and multi-page documents",
+    "tags": ["procesync", "tables", "multi-page", "line items", "extraction"],
+    "body": "Yes. Procesync reads line items in tables and handles documents spread across several pages, so long invoices and detailed bills are captured correctly.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-050",
+    "topic": "procesync",
+    "title": "How does Procesync check the data is correct",
+    "tags": ["procesync", "validation rules", "gst", "hsn", "checks", "accuracy"],
+    "body": "Procesync automatically checks the data it reads against your business rules, for example GST and HSN checks or amount checks. Anything that does not pass is flagged, so errors are caught early.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-051",
+    "topic": "procesync",
+    "title": "Can I review and correct what Procesync extracted",
+    "tags": ["procesync", "review", "correct", "side by side", "workbench"],
+    "body": "Yes. You can see the original document and the extracted data side by side, and fix anything the system got wrong before it moves ahead. This keeps your records clean.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-052",
+    "topic": "procesync",
+    "title": "Does Procesync do GST and HSN checks",
+    "tags": ["procesync", "gst", "hsn", "tax", "validation", "india"],
+    "body": "Yes. Procesync's validation rules can run GST and HSN checks on the data it reads, along with amount checks. This is useful for Indian businesses that need tax details to be correct.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-053",
+    "topic": "procesync",
+    "title": "How does Procesync match invoices to purchase orders",
+    "tags": ["procesync", "invoice automation", "reconciliation", "po", "matching"],
+    "body": "Procesync matches invoices to purchase orders and bills as part of its invoice automation, and tracks vendors and customers. This reconciliation makes sure the invoice agrees with what was ordered before it is approved.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-054",
+    "topic": "procesync",
+    "title": "Can Procesync send data to other systems like Salesforce",
+    "tags": ["procesync", "webhooks", "api", "salesforce", "integration", "send data"],
+    "body": "Yes. Procesync can push results out to your other systems through webhooks or an API, for example into Salesforce. This means the data it captures flows into the tools your team already uses.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-055",
+    "topic": "procesync",
+    "title": "What dashboards and reports does Procesync show",
+    "tags": ["procesync", "dashboards", "reports", "ageing", "charts", "status"],
+    "body": "Procesync shows charts, ageing analysis, and processing status, so you can see at a glance how much is pending, what is overdue, and where documents are in the process.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-056",
+    "topic": "procesync",
+    "title": "Does Procesync work offline or is it cloud based",
+    "tags": ["procesync", "cloud", "offline", "hosting", "saas"],
+    "body": "Procesync is a cloud-based platform, so you can use it from any browser without installing anything. Your data is kept safe in your own secure workspace.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-057",
+    "topic": "procesync",
+    "title": "How long does it take to set up Procesync",
+    "tags": ["procesync", "setup time", "onboarding", "implementation"],
+    "body": "Setup is quick because Procesync fits into tools you already use. Most teams connect their document sources and accounting system and start processing within a short onboarding period. The team helps you through each step.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-058",
+    "topic": "procesync",
+    "title": "Can I try Procesync before buying",
+    "tags": ["procesync", "trial", "demo", "free", "evaluate"],
+    "body": "Yes. You can request a demo on the Procesync website to see it in action with your own kind of documents. The team will walk you through how it fits your business before you decide.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-059",
+    "topic": "procesync",
+    "title": "What languages and document formats does Procesync support",
+    "tags": ["procesync", "languages", "formats", "pdf", "image", "excel"],
+    "body": "Procesync reads PDFs, images, and Excel files, and handles different invoice layouts from different suppliers. If you have a special format, the team can help set up an extraction template for it.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-060",
+    "topic": "procesync",
+    "title": "Who can see my data in Procesync",
+    "tags": ["procesync", "access", "roles", "permissions", "security", "privacy"],
+    "body": "Only the people you allow can see your data. Procesync uses role-based access, so each person sees only what their role permits, and every workspace is kept separate from others.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-061",
+    "topic": "procesync",
+    "title": "What happens if the AI reads something wrong",
+    "tags": ["procesync", "error", "review", "correct", "accuracy", "exception"],
+    "body": "If the AI is unsure or reads something wrong, the document is flagged for a person to review in the Workbench. You can see the document and the data side by side and fix it before it moves ahead, so mistakes are caught early.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-062",
+    "topic": "procesync",
+    "title": "Can Procesync handle high volumes of invoices",
+    "tags": ["procesync", "volume", "scale", "bulk", "performance"],
+    "body": "Yes. Procesync is built to handle large volumes. It can process many documents together from email or a folder, so it suits businesses with thousands of invoices a month.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-063",
+    "topic": "ap",
+    "title": "What is a goods receipt note",
+    "tags": ["ap", "goods receipt", "grn", "matching", "delivery"],
+    "body": "A goods receipt note (GRN) is a record that confirms the goods ordered were actually received. In three-way matching, the invoice is checked against both the purchase order and the goods receipt note before it is approved for payment.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-064",
+    "topic": "ap",
+    "title": "What happens if an invoice does not match the PO",
+    "tags": ["ap", "mismatch", "exception", "tolerance", "matching"],
+    "body": "If an invoice does not match the purchase order within your allowed tolerance, Procesync flags it as an exception instead of approving it. Your team reviews it in the Workbench and decides what to do, so you never pay an incorrect bill by mistake.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-065",
+    "topic": "ap",
+    "title": "What is invoice tolerance",
+    "tags": ["ap", "tolerance", "threshold", "validation", "rules"],
+    "body": "Invoice tolerance is how much difference you allow between an invoice and the purchase order before it is flagged, for example a small price or quantity gap. You set these limits in Procesync, so minor differences pass automatically and bigger ones are reviewed.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-066",
+    "topic": "ar",
+    "title": "How does Procesync help with collections",
+    "tags": ["ar", "collections", "follow up", "receivable", "payment"],
+    "body": "Procesync helps your team track which customer invoices are unpaid and follow up to collect them. This keeps cash coming in on time and reduces the chance of invoices being forgotten.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-067",
+    "topic": "ar",
+    "title": "What is a deduction in Accounts Receivable",
+    "tags": ["ar", "deduction", "short payment", "dispute", "returns"],
+    "body": "A deduction is when a customer pays less than the invoice amount, often due to a return, a discount, or a dispute. Procesync's Accounts Receivable module helps you record and handle these deductions correctly so your books stay accurate.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-068",
+    "topic": "mono-dev",
+    "title": "Can I change the workflow myself in mono-dev",
+    "tags": ["mono-dev", "workflow", "customise", "control", "process flows"],
+    "body": "Yes. That is the whole idea of mono-dev. You can design and change your own Accounts Payable workflow using a visual canvas, instead of waiting for a vendor to do it for you. You stay in control of how documents move through your business.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-069",
+    "topic": "mono-dev",
+    "title": "Does mono-dev keep a record for audits",
+    "tags": ["mono-dev", "audit", "compliance", "log", "history"],
+    "body": "Yes. mono-dev keeps a full audit trail of every action on a document: who did what and when. This makes audits and compliance checks much easier because you can always show how an invoice was handled.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-070",
+    "topic": "augustinnovate",
+    "title": "What makes Augustinnovate different",
+    "tags": ["augustinnovate", "why", "difference", "value", "results"],
+    "body": "Augustinnovate focuses on clear, measurable results like less manual work and faster resolution, not just setting up software. We work closely with your team from understanding your needs to go-live and support, so the solution actually fits how you work.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-071",
+    "topic": "augustinnovate",
+    "title": "Does Augustinnovate work with small businesses",
+    "tags": ["augustinnovate", "small business", "sme", "who", "clients"],
+    "body": "Yes. Augustinnovate works with businesses of different sizes, from small teams to larger companies. We shape the solution to fit your needs and budget, so you only pay for what helps you.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-072",
+    "topic": "augustinnovate",
+    "title": "Can Augustinnovate build a custom solution for us",
+    "tags": ["augustinnovate", "custom software", "bespoke", "development"],
+    "body": "Yes. Along with setting up tools like monday.com, Salesforce, and Freshworks, Augustinnovate builds custom software such as web apps, mobile apps, and APIs when you need something made specially for your business.",
+    "link": "https://www.augustinnovate.com/"
+  },
+  {
+    "id": "KB-073",
+    "topic": "procesync",
+    "title": "Is my financial data secure with Procesync",
+    "tags": ["procesync", "security", "encryption", "finance", "data protection"],
+    "body": "Yes. Procesync protects your financial data with encryption when it is moving and when it is stored, role-based access so only the right people see it, and a full audit trail. Each business is kept in its own separate, secure workspace.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-074",
+    "topic": "procesync",
+    "title": "Can Procesync connect to WhatsApp",
+    "tags": ["procesync", "whatsapp", "ingestion", "documents", "integration"],
+    "body": "Yes. Procesync can take documents in through WhatsApp, along with email, Google Drive, OneDrive, and direct upload. This makes it easy for people to send invoices the way they already do.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-075",
+    "topic": "procesync",
+    "title": "What support do I get with Procesync",
+    "tags": ["procesync", "support", "help", "onboarding", "assistance"],
+    "body": "The Procesync team helps you set up, connect your systems, and get going, and is available if you need help later. You can also use this chat to get answers or raise a support ticket anytime.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-076",
+    "topic": "procesync",
+    "title": "How does Procesync fit into the supply chain",
+    "tags": ["procesync", "supply chain", "procure to pay", "procurement", "suppliers"],
+    "body": "Procesync handles the finance side of your supply chain, often called procure-to-pay. When you buy from a supplier, there is a purchase order, the goods arrive with a goods receipt, and the supplier sends an invoice. Procesync reads these documents, matches them together, and gets the invoice approved and paid. This keeps the flow from ordering to paying smooth and accurate.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-077",
+    "topic": "procesync",
+    "title": "What is procure-to-pay (P2P)",
+    "tags": ["procesync", "procure to pay", "p2p", "supply chain", "ap"],
+    "body": "Procure-to-pay (P2P) is the full journey of buying something and paying for it: raise a purchase order, receive the goods, get the supplier's invoice, match everything, approve it, and pay. Procesync automates the document and finance steps of this journey so there is less manual work and fewer errors.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-078",
+    "topic": "procesync",
+    "title": "Does Procesync read trade documents and letters of credit",
+    "tags": ["procesync", "trade documents", "letter of credit", "lc", "import export"],
+    "body": "Yes. Along with invoices and purchase orders, Procesync can read trade documents such as letters of credit. This is useful for businesses that import or export, where supply-chain paperwork needs to be captured and checked accurately.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-079",
+    "topic": "procesync",
+    "title": "Does Procesync track inventory or stock",
+    "tags": ["procesync", "inventory", "stock", "goods receipt", "items"],
+    "body": "Procesync is mainly a finance automation tool, so it does not run a full inventory system by itself. But it works closely with inventory through goods receipts and item master data: it checks that the items and quantities on an invoice match what was ordered and received. For full stock tracking, it connects to your ERP or inventory system.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-080",
+    "topic": "procesync",
+    "title": "What is item master data in Procesync",
+    "tags": ["procesync", "item master", "master data", "inventory", "rate contract"],
+    "body": "Item master data is your list of items you buy or sell, along with details like rates or rate contracts. Procesync uses this so that invoices and orders link to the right item at the right price, which helps with matching and keeps your records consistent.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-081",
+    "topic": "mono-dev",
+    "title": "How do workflows run in mono-dev",
+    "tags": ["mono-dev", "workflow", "process flows", "stages", "automation"],
+    "body": "In mono-dev, a document moves through stages you design on a visual canvas: first extraction (the AI reads the document), then validation (it is checked against your rules), then approval (the right people sign off), then posting (the data goes into your accounting system). You decide the order and rules, so the workflow runs automatically the way your business wants.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-082",
+    "topic": "mono-dev",
+    "title": "What triggers a workflow in mono-dev",
+    "tags": ["mono-dev", "trigger", "event", "automation", "code workflows"],
+    "body": "A workflow in mono-dev can start automatically when something happens, for example a new invoice arrives by email or is uploaded. From there it flows through the stages you set. You can also add custom, event-driven logic for special rules unique to your business.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-083",
+    "topic": "mono-dev",
+    "title": "What is the Document Assistant bot in mono-dev",
+    "tags": ["mono-dev", "document assistant", "bot", "ai", "q&a", "fetch details"],
+    "body": "The Document Assistant is an AI helper inside mono-dev. You can ask it questions about your documents in plain language, and it fetches the details for you, for example the amount on an invoice, the vendor, the due date, or its current status. It saves you from digging through files by hand.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-084",
+    "topic": "mono-dev",
+    "title": "Can the mono-dev bot fetch invoice or document details",
+    "tags": ["mono-dev", "document assistant", "fetch", "details", "invoice", "status"],
+    "body": "Yes. The Document Assistant bot in mono-dev can fetch details from your documents when you ask, such as an invoice amount, vendor name, dates, line items, or where the document is in the workflow. You just ask in plain language and it pulls the answer from the document.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-085",
+    "topic": "mono-dev",
+    "title": "How does approval work inside a mono-dev workflow",
+    "tags": ["mono-dev", "approval", "workflow", "routing", "limits"],
+    "body": "Inside a mono-dev workflow, once a document is read and validated, it is routed to the right approver based on rules you set, such as amount limits or department. You can use modes like a single approver, any one of a group, all of a group, or a quorum. This keeps approvals in your control while the rest runs automatically.",
+    "link": "https://mono-dev.procesync.ai/"
+  },
+  {
+    "id": "KB-086",
+    "topic": "procesync",
+    "title": "How does Procesync help vendors and suppliers",
+    "tags": ["procesync", "vendor", "supplier", "portal", "supply chain"],
+    "body": "Procesync has a self-service vendor portal where your suppliers can log in to see their invoices and purchase orders and update their own details. This reduces back-and-forth emails and keeps supplier information correct, which helps the whole supply chain run smoothly.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-087",
+    "topic": "procesync",
+    "title": "What is Treasury in Procesync",
+    "tags": ["procesync", "treasury", "cash", "bank", "payments"],
+    "body": "Treasury is the part of Procesync that manages your cash and bank side. It matches your bank statements to your payment records, handles payment processing like ACH, manages cash cases, and supports multiple currencies. In short, it helps make sure the money in your bank matches your books.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-088",
+    "topic": "procesync",
+    "title": "How does Treasury handle cash reconciliation",
+    "tags": ["procesync", "treasury", "cash reconciliation", "bank", "remittance", "matching"],
+    "body": "Cash reconciliation means matching the money that moved in your bank against your own records of payments and receipts (remittances). Procesync's Treasury does this matching automatically, so you can quickly see what lines up and spot anything that does not, without checking each line by hand.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-089",
+    "topic": "procesync",
+    "title": "Does Procesync Treasury handle ACH and multiple currencies",
+    "tags": ["procesync", "treasury", "ach", "currency", "multi-currency", "payments"],
+    "body": "Yes. Procesync's Treasury module handles ACH payment processing and supports multiple currencies. This helps businesses that make electronic payments and that deal with suppliers or customers in different currencies.",
+    "link": "https://procesync.ai/"
+  },
+  {
+    "id": "KB-090",
+    "topic": "procesync",
+    "title": "What is a cash case in Procesync",
+    "tags": ["procesync", "treasury", "cash case", "exception", "reconciliation"],
+    "body": "A cash case is a way Procesync's Treasury groups and tracks a cash or bank item that needs attention, for example a payment that did not match cleanly. It gives your team a clear place to review and resolve it, so nothing in your cash reconciliation gets missed.",
+    "link": "https://procesync.ai/"
+  }
+]

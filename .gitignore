@@ -1,0 +1,21 @@
+# deps
+node_modules/
+**/node_modules/
+
+# secrets - never commit
+.env
+**/.env
+*.env
+
+# build output
+dist/
+**/dist/
+.vite/
+
+# runtime data
+backend/data/logs.json
+
+# os / editor
+.DS_Store
+*.log
+.claude/
